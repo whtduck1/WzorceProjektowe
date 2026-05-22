@@ -1,0 +1,14 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\bin\Debug\net8.0\Zadanie 1.3 Builder.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\bin\Debug\net8.0\Zadanie 1.3 Builder.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\bin\Debug\net8.0\Zadanie 1.3 Builder.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\bin\Debug\net8.0\Zadanie 1.3 Builder.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\bin\Debug\net8.0\Zadanie 1.3 Builder.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\refint\Zadanie 1.3 Builder.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\Zadanie 1.3 Builder.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.3 Builder\obj\Debug\net8.0\ref\Zadanie 1.3 Builder.dll

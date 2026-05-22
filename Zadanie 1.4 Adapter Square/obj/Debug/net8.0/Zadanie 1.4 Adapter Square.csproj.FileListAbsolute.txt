@@ -1,0 +1,14 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\bin\Debug\net8.0\Zadanie 1.4 Adapter Square.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\bin\Debug\net8.0\Zadanie 1.4 Adapter Square.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\bin\Debug\net8.0\Zadanie 1.4 Adapter Square.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\bin\Debug\net8.0\Zadanie 1.4 Adapter Square.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\bin\Debug\net8.0\Zadanie 1.4 Adapter Square.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\refint\Zadanie 1.4 Adapter Square.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\Zadanie 1.4 Adapter Square.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.4 Adapter Square\obj\Debug\net8.0\ref\Zadanie 1.4 Adapter Square.dll

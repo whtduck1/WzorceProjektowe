@@ -1,0 +1,14 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\bin\Debug\net8.0\Zadanie 1.2 Singleton.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\bin\Debug\net8.0\Zadanie 1.2 Singleton.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\bin\Debug\net8.0\Zadanie 1.2 Singleton.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\bin\Debug\net8.0\Zadanie 1.2 Singleton.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\bin\Debug\net8.0\Zadanie 1.2 Singleton.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\refint\Zadanie 1.2 Singleton.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\Zadanie 1.2 Singleton.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.2 Singleton\obj\Debug\net8.0\ref\Zadanie 1.2 Singleton.dll

@@ -1,0 +1,14 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\bin\Debug\net8.0\Zadanie 1.5 Adapter System.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\bin\Debug\net8.0\Zadanie 1.5 Adapter System.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\bin\Debug\net8.0\Zadanie 1.5 Adapter System.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\bin\Debug\net8.0\Zadanie 1.5 Adapter System.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\bin\Debug\net8.0\Zadanie 1.5 Adapter System.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\refint\Zadanie 1.5 Adapter System.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\Zadanie 1.5 Adapter System.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.5 Adapter System\obj\Debug\net8.0\ref\Zadanie 1.5 Adapter System.dll

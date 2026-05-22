@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\witam\\Desktop\\ak wzorce\\Zadanie 1.3 Builder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31A0CEE7-459E-4305-A1DD-AA93C0606927}|Zadanie 1.3 Builder.csproj|c:\\users\\witam\\desktop\\ak wzorce\\zadanie 1.3 builder\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{31A0CEE7-459E-4305-A1DD-AA93C0606927}|Zadanie 1.3 Builder.csproj|solutionrelative:classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31A0CEE7-459E-4305-A1DD-AA93C0606927}|Zadanie 1.3 Builder.csproj|c:\\users\\witam\\desktop\\ak wzorce\\zadanie 1.3 builder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31A0CEE7-459E-4305-A1DD-AA93C0606927}|Zadanie 1.3 Builder.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\witam\\Desktop\\ak wzorce\\Zadanie 1.3 Builder\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\witam\\Desktop\\ak wzorce\\Zadanie 1.3 Builder\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-05-21T17:07:39.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\witam\\Desktop\\ak wzorce\\Zadanie 1.3 Builder\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\witam\\Desktop\\ak wzorce\\Zadanie 1.3 Builder\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:06:01.692Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
