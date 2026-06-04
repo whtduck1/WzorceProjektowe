@@ -1,0 +1,15 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\bin\Debug\net8.0\Zadanie 1.6 Decorator.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\bin\Debug\net8.0\Zadanie 1.6 Decorator.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\bin\Debug\net8.0\Zadanie 1.6 Decorator.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\bin\Debug\net8.0\Zadanie 1.6 Decorator.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\bin\Debug\net8.0\Zadanie 1.6 Decorator.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.sourcelink.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\refint\Zadanie 1.6 Decorator.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\Zadanie 1.6 Decorator.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.6 Decorator\obj\Debug\net8.0\ref\Zadanie 1.6 Decorator.dll
