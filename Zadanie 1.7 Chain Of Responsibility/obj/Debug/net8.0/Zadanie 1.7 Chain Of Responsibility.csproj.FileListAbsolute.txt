@@ -1,0 +1,15 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\bin\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\bin\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\bin\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\bin\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\bin\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.sourcelink.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\refint\Zadanie 1.7 Chain Of Responsibility.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\Zadanie 1.7 Chain Of Responsibility.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.7 Chain Of Responsibility\obj\Debug\net8.0\ref\Zadanie 1.7 Chain Of Responsibility.dll

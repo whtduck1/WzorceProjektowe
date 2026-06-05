@@ -1,0 +1,15 @@
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\bin\Debug\net8.0\Zadanie 1.9 Observer.exe
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\bin\Debug\net8.0\Zadanie 1.9 Observer.deps.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\bin\Debug\net8.0\Zadanie 1.9 Observer.runtimeconfig.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\bin\Debug\net8.0\Zadanie 1.9 Observer.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\bin\Debug\net8.0\Zadanie 1.9 Observer.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.AssemblyInfoInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.AssemblyInfo.cs
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.csproj.CoreCompileInputs.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.sourcelink.json
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\refint\Zadanie 1.9 Observer.dll
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.pdb
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\Zadanie 1.9 Observer.genruntimeconfig.cache
+C:\Users\witam\Desktop\ak wzorce\Zadanie 1.9 Observer\obj\Debug\net8.0\ref\Zadanie 1.9 Observer.dll
